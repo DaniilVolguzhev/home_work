@@ -20,7 +20,11 @@ python/
 
 ---
 
-## To run the tests you will need to install pytest, libraries and Allure 
+## To run the tests you will need to install dependencies inside the Python folder via terminal
+
+```bash
+cd python
+```
 
 ## 1. Install Python dependencies:
 ```bash
