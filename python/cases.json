@@ -1,0 +1,170 @@
+{
+  "fast_cases": [
+    {
+      "index": 0,
+      "expected": 2,
+      "expected_error": null,
+      "description": "edge/boundary first prime — smallest possible index,always returns 2"
+    },
+    {
+      "index": 1,
+      "expected": 3,
+      "expected_error": null,
+      "description": "edge/boundary second ,  minimum valid index +1, always returns 3"
+    },
+    {
+      "index": 4,
+      "expected": 11,
+      "expected_error": null,
+      "description": "edge — first prime greater than 10"
+    },
+    {
+      "index": 19,
+      "expected": 71,
+      "expected_error": null,
+      "description": "20th prime"
+    },
+    {
+      "index": 24,
+      "expected": 97,
+      "expected_error": null,
+      "description": "boundary/edge — last two-digit prime and last single-segment prime boundary"
+    },
+    {
+      "index": 25,
+      "expected": 101,
+      "expected_error": null,
+      "description": "boundary/edge — first 3-digit prime (101) and first prime over 100"
+    },
+    {
+      "index": 99,
+      "expected": 541,
+      "expected_error": null,
+      "description": "100th prime"
+    },
+    {
+      "index": 500,
+      "expected": 3581,
+      "expected_error": null,
+      "description": "501st prime"
+    },
+    {
+      "index": 986,
+      "expected": 7793,
+      "expected_error": null,
+      "description": "987th prime"
+    },
+    {
+      "index": 2000,
+      "expected": 17393,
+      "expected_error": null,
+      "description": "2001st prime"
+    },
+    {
+      "index": 1000000,
+      "expected": 15485867,
+      "expected_error": null,
+      "description": "one millionth prime"
+    },
+    {
+      "index": 10000000,
+      "expected": 179424691,
+      "expected_error": null,
+      "description": "ten millionth prime"
+    },
+    {
+      "index": -1,
+      "expected": null,
+      "expected_error": "ValueError",
+      "description": "negative/boundary — index -1 raises ValueError and one below minimum valid index (-1)"
+    },
+    {
+      "index": -100,
+      "expected": null,
+      "expected_error": "ValueError",
+      "description": "negative — large negative index raises ValueError"
+    },
+    {
+      "index": "zero",
+      "expected": null,
+      "expected_error": "TypeError",
+      "description": "negative — string index raises TypeError"
+    },
+    {
+      "index": 1.5,
+      "expected": null,
+      "expected_error": "TypeError",
+      "description": "negative — float index raises TypeError"
+    },
+    {
+      "index": null,
+      "expected": null,
+      "expected_error": "TypeError",
+      "description": "negative — null index raises TypeError"
+    },
+    {
+      "index": true,
+      "expected": 3,
+      "expected_error": null,
+      "description": "negative — bool True treated as int 1 returns 3"
+    },
+     {
+      "index": 167,
+      "expected": 997,
+      "expected_error": null,
+      "description": "boundary — last 3-digit prime (997)"
+    },
+    {
+      "index": 168,
+      "expected": 1009,
+      "expected_error": null,
+      "description": "boundary — first 4-digit prime (1009)"
+    },
+    {
+      "index": 1228,
+      "expected": 9973,
+      "expected_error": null,
+      "description": "boundary — last 4-digit prime (9973)"
+    },
+    {
+      "index": 1229,
+      "expected": 10007,
+      "expected_error": null,
+      "description": "boundary — first 5-digit prime (10007)"
+    },
+    {
+      "index": 9591,
+      "expected": 99991,
+      "expected_error": null,
+      "description": "boundary — last 5-digit prime (99991)"
+    }
+  ],
+  "slow_cases": [
+    {
+      "index": 100000000,
+      "expected": 2038074751,
+      "expected_error": null,
+      "description": "hundred millionth prime (~3 min)"
+    }
+  ],
+  "performance_cases": [
+    {
+      "index": 9999,
+      "expected": 104729,
+      "max_seconds": 1,
+      "description": "perf — 10000th prime under 1s"
+    },
+    {
+      "index": 999999,
+      "expected": 15485863,
+      "max_seconds": 5,
+      "description": "perf — millionth prime under 5s"
+    },
+    {
+      "index": 9999999,
+      "expected": 179424673,
+      "max_seconds": 30,
+      "description": "perf — 10 millionth prime under 30s"
+    }
+  ]
+}
